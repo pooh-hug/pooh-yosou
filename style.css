@@ -118,7 +118,12 @@ a { color: var(--accent); }
 .article ul, .article ol { margin: 0 0 1.15em; padding-left: 1.5em; }
 .article li { margin-bottom: 0.55em; line-height: 1.75; }
 .article ol li::marker { font-weight: 700; color: var(--accent); }
+.article img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 .article table { border-collapse: collapse; width: 100%; margin: 14px 0 20px; font-size: 0.95rem; display: block; overflow-x: auto; }
+@media (max-width: 640px) {
+  .article table { font-size: 0.85rem; }
+  .article th, .article td { padding: 6px 8px; }
+}
 .article th, .article td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
 .article th { background: var(--accent-soft); }
 .article tbody tr:nth-child(even) { background: #faf8f2; }
